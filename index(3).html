@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ابدأ 2027 وانت في الفورمة</title>
+<meta name="claude:search" content="صفحة تهنئة بالسنة الجديدة 2027 بلون أحمر وتلج وألعاب نارية. فيها عداد تنازلي وزرار لاستلام هدية عبر واتساب ولينك استمارة متابعة أونلاين.">
+<style>
+:root{color-scheme:dark;--bg:#4a0008;--y:#fff;--r:#c1121f;--w:#fff;--g:#f3c9cc}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--w);font-family:Cairo,Tahoma,sans-serif;line-height:1.7;text-align:center}
+h1,h2,.year{font-family:Lalezar,Cairo,sans-serif;font-weight:400;line-height:1.3}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+header{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;padding:32px 16px;background:linear-gradient(#c1121f,#4a0008)}
+.year{font-size:clamp(7rem,34vw,17rem);color:var(--y);line-height:1;direction:ltr}
+h1{font-size:clamp(2rem,7vw,3.8rem)}
+h2{font-size:2.2rem;color:var(--y);margin-bottom:16px}
+.count{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.count div{border-bottom:4px solid var(--y);min-width:70px;padding:4px}
+.count b{display:block;font-size:2rem;font-variant-numeric:tabular-nums}
+.btn{display:inline-block;background:var(--y);color:#c1121f;font-weight:700;font-size:1.2rem;padding:14px 36px;border-radius:6px;text-decoration:none;border:2px solid var(--y);cursor:pointer;font-family:inherit}
+.alt{background:transparent;color:var(--y)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+section{padding:56px 16px;max-width:1000px;margin:auto}
+.gallery{columns:3 240px;column-gap:12px}
+.gallery img{width:100%;display:block;margin-bottom:12px;border-radius:6px}
+.cta{background:var(--r);color:#fff;padding:56px 16px}
+.cta h2{color:#fff}
+.cta .btn{background:#fff;color:#c1121f}
+footer{padding:28px 28px 100px;color:var(--g)}
+.gift{position:fixed;inset:0;z-index:4;background:#000d;display:flex;align-items:center;justify-content:center;padding:20px}
+#x:checked+.gift{display:none}
+.box{background:#c1121f;border:3px solid var(--y);border-radius:16px;padding:32px 20px;max-width:380px;width:100%}
+.box .ic{font-size:5rem;line-height:1.3}
+.box .btn{display:block;margin:18px 0 10px}
+.close{background:none;border:0;color:var(--g);font:inherit;cursor:pointer;text-decoration:underline}
+.float{position:fixed;bottom:16px;left:16px;z-index:3}
+.snow{position:fixed;top:-5vh;z-index:6;pointer-events:none;color:#fff;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.snow{display:none}}
+</style>
+</head>
+<body>
+<input type="checkbox" id="x" hidden><div class="gift" id="gift" role="dialog" aria-modal="true" aria-labelledby="gt">
+  <div class="box">
+    <div class="ic">🎁</div>
+    <h2 id="gt">ليك هدية بمناسبة السنة الجديدة</h2>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/EngMahmoudiT?s=p">استلم هديتك من كابتن محمود</a>
+    <label class="close" for="x">شوف الموقع الأول</label>
+  </div>
+</div>
+<a class="btn float" target="_blank" rel="noopener" href="https://wa.me/EngMahmoudiT?s=p">🎁 استلم هديتك من كابتن محمود</a>
+<canvas id="fx" aria-hidden="true"></canvas>
+<header>
+  <div class="year">2027</div>
+  <h1>جاهز تبقى في الفورمة السنة الجاية؟</h1>
+  <p id="msg">فاضل على السنة الجديدة</p>
+  <div class="count" id="count">
+    <div><b id="d">0</b>يوم</div><div><b id="h">0</b>ساعة</div><div><b id="m">0</b>دقيقة</div><div><b id="s">0</b>ثانية</div>
+  </div>
+  <a class="btn" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLSddUnCV28MJ2xEWdpTi57aE65l5aW2M0Mihzzt5TC9iqB5dkw/viewform">اشترك دلوقتي</a>
+  <button class="btn alt" id="party">احتفل معانا 🎆</button>
+  <a class="btn alt" id="share" target="_blank" rel="noopener" href="https://wa.me/?text=https%3A%2F%2Fclaude.ai%2Fartifact%2FHFVQonE9bNC4CTvGApGEKi">شارك اللينك على واتساب</a>
+</header>
+<div class="cta">
+  <h2>سنة جديدة، وبداية جديدة</h2>
+  <p>املا استمارة المتابعة الأونلاين وابدأ خطوتك الأولى.</p><br>
+  <a class="btn" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLSddUnCV28MJ2xEWdpTi57aE65l5aW2M0Mihzzt5TC9iqB5dkw/viewform">استمارة متابعة أونلاين</a>
+</div>
+<i class="snow" aria-hidden="true" style="left:0%;font-size:10px;animation-duration:7s;animation-delay:-0s">❄</i><i class="snow" aria-hidden="true" style="left:37%;font-size:14px;animation-duration:8s;animation-delay:-1s">❄</i><i class="snow" aria-hidden="true" style="left:74%;font-size:18px;animation-duration:9s;animation-delay:-2s">❄</i><i class="snow" aria-hidden="true" style="left:11%;font-size:22px;animation-duration:10s;animation-delay:-3s">❄</i><i class="snow" aria-hidden="true" style="left:48%;font-size:26px;animation-duration:11s;animation-delay:-4s">❄</i><i class="snow" aria-hidden="true" style="left:85%;font-size:10px;animation-duration:12s;animation-delay:-5s">❄</i><i class="snow" aria-hidden="true" style="left:22%;font-size:14px;animation-duration:7s;animation-delay:-6s">❄</i><i class="snow" aria-hidden="true" style="left:59%;font-size:18px;animation-duration:8s;animation-delay:-7s">❄</i><i class="snow" aria-hidden="true" style="left:96%;font-size:22px;animation-duration:9s;animation-delay:-8s">❄</i><i class="snow" aria-hidden="true" style="left:33%;font-size:26px;animation-duration:10s;animation-delay:-9s">❄</i><i class="snow" aria-hidden="true" style="left:70%;font-size:10px;animation-duration:11s;animation-delay:-10s">❄</i><i class="snow" aria-hidden="true" style="left:7%;font-size:14px;animation-duration:12s;animation-delay:-0s">❄</i>
+<footer>كل سنة وانتم طيبين وبصحة وقوة 💪</footer>
+<script>
+if(location.protocol.startsWith("http")&&!/claude/.test(location.hostname))document.getElementById("share").href="https://wa.me/?text="+encodeURIComponent(location.href);
+const end=new Date(2027,0,1);
+function tick(){
+  let t=Math.max(0,Math.floor((end-Date.now())/1000));
+  if(!t){msg.textContent="كل سنة وانت طيب! سنة 2027 بدأت، يلا بينا";count.hidden=true;return}
+  d.textContent=Math.floor(t/86400);h.textContent=Math.floor(t/3600)%24;m.textContent=Math.floor(t/60)%60;s.textContent=t%60;
+}
+const msg=document.getElementById("msg"),count=document.getElementById("count"),d=document.getElementById("d"),h=document.getElementById("h"),m=document.getElementById("m"),s=document.getElementById("s");
+tick();setInterval(tick,1000);
+const c=document.getElementById("fx"),x=c.getContext("2d");
+let p=[],on=false;
+function size(){c.width=innerWidth;c.height=innerHeight}
+size();addEventListener("resize",size);
+function burst(){
+  const bx=Math.random()*c.width,by=Math.random()*c.height*.6,col=["#ff8fa3","#fff","#ff4d6d","#4cc9f0"][Math.random()*4|0];
+  for(let i=0;i<60;i++){const a=Math.random()*6.28,v=Math.random()*5+1;p.push({x:bx,y:by,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:70,col})}
+  if(!on){on=true;draw()}
+}
+function draw(){
+  x.clearRect(0,0,c.width,c.height);
+  p=p.filter(q=>q.l-->0);
+  for(const q of p){q.x+=q.vx;q.y+=q.vy;q.vy+=.05;x.globalAlpha=q.l/70;x.fillStyle=q.col;x.fillRect(q.x,q.y,3,3)}
+  if(p.length)requestAnimationFrame(draw);else on=false;
+}
+function show(){for(let i=0;i<7;i++)setTimeout(burst,i*350)}
+document.getElementById("party").onclick=show;
+</script>
+</body>
+</html>
